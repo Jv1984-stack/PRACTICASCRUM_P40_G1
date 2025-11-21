@@ -1,0 +1,18 @@
+# Node
+node_modules/
+dist/
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Database / OS
+*.sqlite3
+*.db
+.DS_Store
